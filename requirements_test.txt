@@ -11,7 +11,7 @@ isort>=5.13.0
 ruff>=0.2.0
 
 # Pre-commit
-pre-commit>=3.6.0
+pre-commit>=4.6.0
 
 # Integration requirements
 alnor-sdk>=0.3.1
